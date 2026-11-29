@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - M.O.M.S.</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="about_styles.css"> 
+</head>
+<body>
+      <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top py-3">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand me-5 pe-5" href="index.html"> 
+                <img src="Images/MOMS logos- Black.png" alt="MOMS Logo" class="logo-img">
+            </a>
+            <!-- Navbar Toggler for Mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav mx-auto gap-5 px-5"> 
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="communityDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Community
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="communityDropdown">
+                            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                            <li><a class="dropdown-item" href="#">Forum</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="resourcesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Resources
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="resourcesDropdown">
+                            <li><a class="dropdown-item" href="#">Articles</a></li>
+                            <li><a class="dropdown-item" href="#">By State</a></li>
+                            <li><a class="dropdown-item" href="#">FAQs</a></li>
+                            <li><a class="dropdown-item" href="#">Advisors</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Legacy Pages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                </ul>
+                <!-- Actions: Donate & Search -->
+                <div class="d-flex align-items-center ms-5 gap-5"> 
+                    <a href="#" class="btn btn-primary donate-button px-4">Donate</a>
+                    <button class="btn btn-light p-0">
+                        <img src="images/search-interface-symbol.png" alt="Search" class="search-icon">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+   
+     <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content text-white">
+            <h1 class="hero-title">About</h1>
+        </div>
+        <img src="images/hero_2.png" alt="Hero Image" class="hero-bg">
+    </header>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <!-- The M.O.M.S. Story -->
+            <div class="about-row">
+                <div class="about-image">
+                    <img src="images/moms_story.png" alt="The M.O.M.S. Story" class="main-image">
+                    <div class="shadow-image"></div>
+                </div>
+                <div class="about-text">
+                    <h2 class="about-heading">The M.O.M.S. Story</h2>
+                    <p>
+                        The M.O.M.S. Group was founded in June 2019 by Tina Ford, a Clairton resident, in the wake of the death
+                        of her son Armani Ford. Through her pain, a purpose was birthed. Tina formed the group to reach out
+                        and help support others who have unfortunately experienced the same tragedy.
+                    </p>
+                    <p>
+                        Since its inception the M.O.M.S. Group has held several fundraisers to support the group participants
+                        in traveling to speaking engagements to spread awareness of the issue of violence and the rippling
+                        effect it has on the community.
+                    </p>
+                </div>
+            </div>
+
+           <!-- Our Mission -->
+            <div class="about-row">
+                <div class="about-text">
+                    <h2 class="about-heading">Our Mission</h2>
+                    <p>
+                        We are different in our approach when it comes to how we help to heal. In addition to helping our moms
+                        grab onto hope again, we incorporate the community in our healing process to give back.
+                    </p>
+                    <p>
+                        Moms in our group often host legacy projects, community-driven events such as fundraisers, to honor their
+                        lost loved ones. We have also put together an autobiographical drama titled The Mom-a-logues, where several
+                        members of the group speak on their loss to audiences.
+                    </p>
+                    <p>
+                        With the support of M.O.M.S. Group, Rep. Austin Davis introduced legislation that will help provide
+                        additional time and space for families of victims to grieve without fear of becoming homeless and/or
+                        experiencing financial difficulty.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="images/our_mission.png" alt="Our Mission" class="main-image">
+                    <div class="shadow-image"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</body>
+</html>
